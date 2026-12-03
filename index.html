@@ -236,6 +236,7 @@
         <a href="#sec-generos" class="hover:text-[#E83E8C] transition">3. Género Principal</a>
         <a href="#sec-constelacion" class="hover:text-[#E83E8C] transition">4. Colección CDs (p5.js)</a>
         <a href="#sec-cierre" class="hover:text-[#E83E8C] transition">5. Veredicto Final</a>
+        <a href="#sec-reflexiones" class="hover:text-[#E83E8C] transition">6. Reflexiones</a>
       </nav>
       <span class="text-xs font-semibold px-3 py-1 rounded-full bg-pink-100 text-[#E83E8C]">
         2001 – 2010 · 25 Clásicos
@@ -261,6 +262,7 @@
         </h1>
 
         <p class="text-lg sm:text-xl text-gray-700 leading-relaxed font-medium">
+          Early 2000s Chick Flicks Analysis utilizando herramientas de inteligencia artificial para obtener hallazgos.
           ¿En qué plataformas y modalidad de suscripción se encuentran hoy las comedias románticas de los 2000s? ¿Cuáles son sus calificaciones, cuánto recaudaron en taquilla y cuál es el género principal que define a cada clásico?
         </p>
 
@@ -289,14 +291,22 @@
       <!-- Columna visual: Reproductor / CD Y2K interactivo -->
       <div class="lg:col-span-5 flex flex-col items-center justify-center">
         <div class="relative w-64 h-64 sm:w-80 sm:h-80 flex items-center justify-center">
-          <img
-            src="assets/img/cd6.png"
-            alt="Disco inspirado en la banda sonora de Mean Girls"
-            class="w-full h-full object-contain"
-          />
+          <button
+            id="hero-cd-carousel"
+            type="button"
+            aria-label="Cambiar imagen del CD"
+            class="w-full h-full rounded-full cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#9B5DE5]"
+          >
+            <img
+              id="hero-cd-image"
+              src="assets/img/cd2.png"
+              alt="CD de portada, imagen 1 de 7"
+              class="w-full h-full object-contain transition-opacity duration-500 ease-in-out"
+            />
+          </button>
         </div>
         <p class="mt-4 text-xs text-center text-gray-500 italic max-w-xs">
-          Inspirado en las bandas sonoras y estuches de CD que acompañaron la era dorada de las comedias románticas.
+          Haz clic en el CD para cambiar la imagen; el carrusel se repite automáticamente con discos de la época.
         </p>
       </div>
     </div>
@@ -342,25 +352,22 @@
       <div class="lg:col-span-5">
         <div class="step-card is-active" data-step="0">
           <span class="text-xs font-bold uppercase text-[#E83E8C]">Paso 1 · Panorama General (MX y US)</span>
-          <h3 class="text-xl font-bold mt-1 mb-2">¿Quién domina el catálogo nostálgico?</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
-            Al filtrar los registros exclusivamente para <strong>México (MX)</strong> y <strong>Estados Unidos (US)</strong>, observamos que las tiendas digitales como <em>Amazon Video</em> y <em>Apple TV Store</em> lideran el volumen total de ofertas disponibles para estas 25 películas.
+            Nos interesa identificar qué plataformas cuentan con una mayor presencia de las 25 comedias románticas que seleccionamos, considerando únicamente su disponibilidad en México y Estados Unidos.
           </p>
         </div>
 
         <div class="step-card" data-step="1">
           <span class="text-xs font-bold uppercase text-[#9B5DE5]">Paso 2 · Modalidades Agrupadas</span>
-          <h3 class="text-xl font-bold mt-1 mb-2">Suscripción vs. Renta/Compra vs. Gratis</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
-            Al agrupar las modalidades en tres grandes bloques —<strong>Suscripción</strong>, <strong>Renta / Compra</strong> y <strong>Gratis (con o sin anuncios)</strong>—, queda claro que la mayoría de los clásicos requieren pago transaccional (renta o compra), mientras que <em>Netflix</em>, <em>Paramount+</em> y <em>Max</em> sostienen el acceso por suscripción mensual.
+            Analizamos las distintas formas de acceder a las comedias románticas de los 2000s para conocer cuántas podemos ver a través de una suscripción, cuáles requieren un pago adicional por renta o compra y cuáles se encuentran disponibles de manera gratuita.
           </p>
         </div>
 
         <div class="step-card" data-step="2">
           <span class="text-xs font-bold uppercase text-[#D99B00]">Paso 3 · Contraste México vs. Estados Unidos</span>
-          <h3 class="text-xl font-bold mt-1 mb-2">Brecha de disponibilidad entre países</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
-            Estados Unidos concentra más del doble de opciones totales que México, impulsado por servicios gratuitos con anuncios como <em>Tubi TV</em> o <em>Pluto TV</em> y canales dentro de Prime Video. Usa los filtros de la gráfica para comparar ambos mercados o buscar una película específica.
+            Nos interesa conocer las diferencias que existen entre México y Estados Unidos en cuanto a la disponibilidad de las películas seleccionadas, las plataformas en las que podemos encontrarlas y sus distintas modalidades de acceso.
           </p>
         </div>
       </div>
@@ -427,25 +434,22 @@
       <div class="lg:col-span-5">
         <div class="step-card is-active" data-step="0">
           <span class="text-xs font-bold uppercase text-[#E83E8C]">Capítulo 02 · Taquilla vs. Crítica</span>
-          <h3 class="text-2xl font-extrabold mt-1 mb-2">Chick Flicks Category Analysis</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
-            Este análisis logra interpretar hallazgos de género, popularidad, recaudación y calificación de <strong>25 películas de comedias románticas</strong> de la época de los 2000s.
+            A partir de nuestra selección de 25 comedias románticas de los 2000s, buscamos conocer qué géneros predominan, cuáles fueron las películas más populares, cuánto recaudaron en taquilla y qué calificaciones obtuvieron.
           </p>
         </div>
 
         <div class="step-card" data-step="1">
           <span class="text-xs font-bold uppercase text-[#9B5DE5]">El fenómeno de taquilla</span>
-          <h3 class="text-xl font-bold mt-1 mb-2">Mamma Mia! lidera la recaudación mundial</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
-            Logramos identificar que <strong>Mamma Mia!</strong> es la película con mayor recaudación de toda la muestra ($609.8M USD), contando además con una sólida calificación de <strong>7.18</strong> en TMDB (dentro del rango de 6.08 a 7.20 de este grupo).
+            Buscamos conocer cuál de las 25 películas seleccionadas obtuvo la mayor recaudación a nivel mundial y cómo se relaciona su éxito en taquilla con la calificación que recibió por parte de la audiencia.
           </p>
         </div>
 
         <div class="step-card" data-step="2">
           <span class="text-xs font-bold uppercase text-[#D99B00]">Nichos y excepciones</span>
-          <h3 class="text-xl font-bold mt-1 mb-2">El único título de fantasía</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
-            En el extremo opuesto, la segunda película con menor recaudación (<em>Aquamarine: Mi Amiga la Sirena</em>, con $23M USD) es también la <strong>única película perteneciente al género de Fantasía</strong> dentro de nuestro análisis.
+            Nos interesa explorar qué distingue a Aquamarine del resto de las películas seleccionadas, al ser la única perteneciente al género de fantasía y conocer cómo fue su desempeño en taquilla en comparación con las demás.
           </p>
         </div>
       </div>
@@ -483,25 +487,22 @@
       <div class="lg:col-span-5">
         <div class="step-card is-active" data-step="0">
           <span class="text-xs font-bold uppercase text-[#E83E8C]">Capítulo 03 · Anatomía del Género</span>
-          <h3 class="text-2xl font-extrabold mt-1 mb-2">¿Qué género principal define a las Chick Flicks?</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
-            Aunque popularmente las llamamos "comedias románticas", las bases de datos de cine clasifican cada obra por su género dominante. En nuestra muestra de 25 películas, <strong>21 títulos (84%) tienen a la Comedia como género principal</strong>.
+            Si bien conocemos estas películas como comedias románticas, queremos identificar cuál es el género principal de cada una y qué tan presente está la comedia dentro de nuestra selección de 25 películas.
           </p>
         </div>
 
         <div class="step-card" data-step="1">
           <span class="text-xs font-bold uppercase text-[#9B5DE5]">Las 4 excepciones a la regla</span>
-          <h3 class="text-xl font-bold mt-1 mb-2">Drama, Fantasía, Romance y Familia</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
-            Solo cuatro películas escapan de la etiqueta principal de Comedia: <strong>Chicas Pesadas</strong> (clasificada principalmente como <em>Drama</em> adolescente), <strong>Aquamarine</strong> (<em>Fantasía</em>), <strong>Diario de una Pasión / El Diario de Noa</strong> (<em>Romance</em> puro) y <strong>El Diario de la Princesa</strong> (<em>Familia</em>).
+            Además de la comedia, nos interesa conocer qué otros géneros forman parte de nuestra selección de películas, entre los que encontramos drama, fantasía, romance y cine familiar.
           </p>
         </div>
 
         <div class="step-card" data-step="2">
           <span class="text-xs font-bold uppercase text-[#D99B00]">Narrativa temática</span>
-          <h3 class="text-xl font-bold mt-1 mb-2">Explora los temas y palabras clave</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
-            Haz clic en cualquier película o filtra por género en la gráfica de la derecha para descubrir las palabras clave temáticas que definen su trama (bodas, instituto, viajes, reencuentros y segundas oportunidades).
+            Queremos identificar los temas y palabras clave que caracterizan las tramas de las películas seleccionadas, como las bodas, la vida escolar, los viajes, los reencuentros y las segundas oportunidades, para conocer qué elementos se repiten entre las Chick Flicks de los 2000s.
           </p>
         </div>
       </div>
@@ -561,25 +562,22 @@
       <div class="lg:col-span-5">
         <div class="step-card is-active" data-step="0">
           <span class="text-xs font-bold uppercase text-[#E83E8C]">Capítulo 04 · Archivo Y2K (p5.js)</span>
-          <h3 class="text-2xl font-extrabold mt-1 mb-2">La década en 25 discos compactos</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
-            Cada película de nuestra lista es representada como un <strong>disco compacto (CD)</strong> de principios de los 2000s. En este primer paso, los discos se ordenan cronológicamente desde <strong>2001 hasta 2010</strong>, mostrando los picos de producción en 2003, 2004 y 2008.
+            Decidimos representar cada una de las 25 películas a través de un disco compacto (CD), un elemento representativo de la época. Las organizamos cronológicamente de 2001 a 2010 para identificar en qué años se estrenaron más películas de nuestra selección.
           </p>
         </div>
 
         <div class="step-card" data-step="1">
           <span class="text-xs font-bold uppercase text-[#9B5DE5]">Paso 2 · El tamaño del éxito</span>
-          <h3 class="text-xl font-bold mt-1 mb-2">Ordenados por recaudación y calificación</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
-            Al cambiar la vista, el diámetro de cada CD escala según su <strong>recaudación en taquilla (USD)</strong> y su posición vertical refleja su <strong>calificación en TMDB</strong>. Observa cómo títulos de 2004 y 2008 dominan los puestos más altos.
+            Para esta visualización, decidimos representar la recaudación en taquilla a través del tamaño de cada CD y su calificación en TMDB mediante su posición vertical. De esta manera, podemos comparar qué películas tuvieron mayor éxito comercial y cuáles fueron mejor recibidas por la audiencia.
           </p>
         </div>
 
         <div class="step-card" data-step="2">
           <span class="text-xs font-bold uppercase text-[#D99B00]">Paso 3 · Exploración libre</span>
-          <h3 class="text-xl font-bold mt-1 mb-2">Inspecciona cada clásico y dónde verlo</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
-            Pasa el cursor sobre cualquier CD para hacerlo girar y consultar su ficha completa: año de estreno, recaudación, calificación, género principal y plataformas disponibles en <strong>México y Estados Unidos</strong>.
+            Al pasar el cursor sobre cada CD, podemos conocer el año de estreno de la película, su recaudación en taquilla, su calificación, el género al que pertenece y las plataformas en las que podemos encontrarla tanto en México como en Estados Unidos.
           </p>
         </div>
       </div>
@@ -692,6 +690,99 @@
           <p>Construido con D3.js v7, p5.js, Scrollama y Flourish.</p>
         </div>
       </footer>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       REFLEXIONES DEL EQUIPO
+       ========================================================= -->
+  <section id="sec-reflexiones" class="max-w-7xl mx-auto px-4 sm:px-8 py-16 border-t border-pink-200/80">
+    <div class="bg-white rounded-3xl border-2 border-pink-300 p-6 sm:p-12 shadow-xl">
+      <div class="max-w-3xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#E83E8C]">Capítulo 06 · Reflexiones</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 text-[#1E1624]">Reflexiones</h2>
+      </div>
+
+      <div class="max-w-4xl space-y-6">
+        <div>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-[#9B5DE5] mb-3">¿Qué encontramos sobre las Chick Flicks de los 2000s?</h3>
+          <p class="text-gray-700 text-sm sm:text-base leading-relaxed">
+            A partir del análisis de nuestras 25 películas, encontramos que Amazon Video y Apple TV Store son las plataformas con mayor presencia en nuestra selección, con 94 y 93 ofertas respectivamente. Al comparar México y Estados Unidos, identificamos que Estados Unidos concentra más del doble de opciones disponibles. También observamos que predominan las modalidades de renta y compra frente a la suscripción y el acceso gratuito.
+          </p>
+          <p class="text-gray-700 text-sm sm:text-base leading-relaxed mt-4">
+            En cuanto a las calificaciones y la recaudación, Mamma Mia! lidera la taquilla mundial con aproximadamente 609.8 millones de dólares, mientras que Chicas Pesadas obtuvo la calificación más alta de nuestra selección, con 7.20 en TMDB. Finalmente, encontramos que la comedia es el género principal del 84% de las películas analizadas (21 de 25), mientras que las cuatro restantes se clasifican como drama, fantasía, romance y familia.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-lg sm:text-xl font-extrabold text-[#9B5DE5] mb-3">¿Qué quedó por explorar?</h3>
+          <p class="text-gray-700 text-sm sm:text-base leading-relaxed">
+            Nuestro análisis nos permitió identificar la disponibilidad, el desempeño comercial y la clasificación de las películas seleccionadas. Sin embargo, quedaron otras relaciones por investigar, como la correlación entre las calificaciones y la recaudación, las diferencias de desempeño según el año de estreno y los cambios en la disponibilidad de estas películas en las plataformas digitales a través del tiempo.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex justify-center py-8 sm:py-10" aria-hidden="true">
+        <img src="assets/img/ref%20fot.png" alt="" class="w-32 h-32 sm:w-40 sm:h-40 object-contain -rotate-6 drop-shadow-lg" />
+      </div>
+
+      <div class="max-w-3xl mb-8">
+        <p class="text-gray-700 text-base sm:text-lg leading-relaxed">
+          Unas palabras de cada integrante sobre el proceso, los aprendizajes y las ideas que nos deja este proyecto.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="relative overflow-hidden rounded-2xl p-6 bg-gradient-to-br from-pink-50 to-amber-50 border-2 border-pink-200 shadow-sm">
+          <div class="flex items-start justify-between gap-4 mb-4">
+            <h3 class="text-xl font-extrabold text-[#E83E8C]">Alexa</h3>
+            <img src="assets/img/cdref3.png" alt="" aria-hidden="true" class="w-16 h-16 shrink-0 object-contain -rotate-6 drop-shadow-md" />
+          </div>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+            Este trabajo me gustó mucho porque pudimos trabajar con un tema que realmente nos interesaba. Aprendí que no basta con tener una buena idea, sino que también hay que saber comunicar visualmente. Me quedo con todo el proceso creativo y con cómo poco a poco nuestras ideas fueron tomando forma. Si volviera a hacer el trabajo, dedicaría más tiempo a experimentar con diferentes propuestas visuales.
+          </p>
+        </article>
+
+        <article class="relative overflow-hidden rounded-2xl p-6 bg-gradient-to-br from-purple-50 to-pink-50 border-2 border-purple-200 shadow-sm">
+          <div class="flex items-start justify-between gap-4 mb-4">
+            <h3 class="text-xl font-extrabold text-[#9B5DE5]">Renata</h3>
+            <img src="assets/img/cdref.png" alt="" aria-hidden="true" class="w-16 h-16 shrink-0 object-contain rotate-6 drop-shadow-md" />
+          </div>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+            Creo que lo más interesante de este proyecto fue ver cómo cada una tenía una perspectiva diferente sobre un mismo tema. Aprendí a escuchar otras propuestas y a encontrar un punto medio entre lo que todas queríamos hacer. Algo que hubiera hecho diferente sería organizarnos mejor desde el principio para tener más tiempo de revisar los detalles finales.
+          </p>
+        </article>
+
+        <article class="relative overflow-hidden rounded-2xl p-6 bg-gradient-to-br from-amber-50 to-pink-50 border-2 border-amber-200 shadow-sm">
+          <div class="flex items-start justify-between gap-4 mb-4">
+            <h3 class="text-xl font-extrabold text-[#D99B00]">Yansi</h3>
+            <img src="assets/img/cdref1.png" alt="" aria-hidden="true" class="w-16 h-16 shrink-0 object-contain -rotate-6 drop-shadow-md" />
+          </div>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+            Este proyecto me hizo ver las chick flicks desde otra perspectiva. Normalmente son películas que vemos por entretenimiento, pero también reflejan tendencias, estereotipos y distintas formas de representar a las mujeres. Me quedo con una visión más crítica de este género y me hubiera gustado profundizar todavía más en cómo ha evolucionado con el paso de los años.
+          </p>
+        </article>
+
+        <article class="relative overflow-hidden rounded-2xl p-6 bg-gradient-to-br from-pink-50 to-purple-50 border-2 border-pink-200 shadow-sm">
+          <div class="flex items-start justify-between gap-4 mb-4">
+            <h3 class="text-xl font-extrabold text-[#E83E8C]">Julieta</h3>
+            <img src="assets/img/cdref2.png" alt="" aria-hidden="true" class="w-16 h-16 shrink-0 object-contain rotate-6 drop-shadow-md" />
+          </div>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+            Personalmente, lo que más me llevo de este trabajo es entender todo lo que hay detrás de una página web. No solamente importa que se vea bonita, sino también que sea fácil de entender, navegar y que todos los elementos tengan coherencia entre sí. Si pudiera cambiar algo, dedicaría más tiempo a probar diferentes maneras de presentar la información y a mejorar la experiencia del usuario.
+          </p>
+        </article>
+
+        <article class="relative overflow-hidden rounded-2xl p-6 bg-gradient-to-br from-purple-50 to-amber-50 border-2 border-purple-200 shadow-sm md:col-span-2 md:max-w-2xl md:mx-auto w-full">
+          <div class="flex items-start justify-between gap-4 mb-4">
+            <h3 class="text-xl font-extrabold text-[#9B5DE5]">Isabella</h3>
+            <img src="assets/img/cd2.png" alt="" aria-hidden="true" class="w-16 h-16 shrink-0 object-contain -rotate-6 drop-shadow-md" />
+          </div>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+            Algo que disfruté mucho fue poder convertir un tema bastante cotidiano en un proyecto creativo y analítico. Aprendí que incluso algo que consumimos constantemente, como las películas, puede ser una fuente de investigación e inspiración. Me quedo con la satisfacción de haber creado algo entre todas y, si tuviéramos más tiempo, me hubiera gustado explorar más ideas y añadir elementos interactivos a la página, ya que la época de las películas tiene un estilo que me gusta mucho.
+          </p>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -1546,6 +1637,43 @@
 
     // Inicialización al cargar la página
     window.addEventListener("DOMContentLoaded", () => {
+      const heroCdButton = document.getElementById("hero-cd-carousel");
+      const heroCdImage = document.getElementById("hero-cd-image");
+      const cdImages = [
+        "assets/img/cd2.png",
+        "assets/img/cd6.png",
+        "assets/img/cdref.png",
+        "assets/img/cdref1.png",
+        "assets/img/cdref2.png",
+        "assets/img/cdref3.png",
+        "assets/img/ref%20fot.png"
+      ];
+      let currentCdIndex = 0;
+      let imageChangeTimeout;
+      let rotationInterval;
+
+      const showNextCd = () => {
+        currentCdIndex = (currentCdIndex + 1) % cdImages.length;
+        heroCdImage.classList.add("opacity-0");
+        window.clearTimeout(imageChangeTimeout);
+        imageChangeTimeout = window.setTimeout(() => {
+          heroCdImage.src = cdImages[currentCdIndex];
+          heroCdImage.alt = `CD de portada, imagen ${currentCdIndex + 1} de ${cdImages.length}`;
+          window.setTimeout(() => heroCdImage.classList.remove("opacity-0"), 50);
+        }, 350);
+      };
+
+      const startCdRotation = () => {
+        window.clearInterval(rotationInterval);
+        rotationInterval = window.setInterval(showNextCd, 3500);
+      };
+
+      heroCdButton.addEventListener("click", () => {
+        showNextCd();
+        startCdRotation();
+      });
+      startCdRotation();
+
       populateMovieSelector();
       renderD3Platforms();
       renderD3Genres();
